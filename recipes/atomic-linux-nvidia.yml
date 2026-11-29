@@ -37,6 +37,7 @@ modules:
     install:
       - Dash to Dock
       - Gtk4 Desktop Icons NG (DING)
+      - Accent Icons
       
   - type: script
     snippets:
