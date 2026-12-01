@@ -66,6 +66,7 @@ modules:
           - io.gitlab.adhami3310.Impression
           - com.mattjakeman.ExtensionManager
           - org.libreoffice.LibreOffice
+          - org.gnome.Boxes
       - notify: false
         scope: user # Also add Flathub user repo, but no user packages
 
